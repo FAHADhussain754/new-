@@ -1,0 +1,6 @@
+{
+  "name": "CampusTech",
+  "description": "Pakistan's dedicated marketplace for buying and selling used laptops, PC parts, and digital accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

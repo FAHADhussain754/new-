@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #0A1324;
+  --color-navy-900: #101D35;
+  --color-navy-800: #182949;
+  --color-navy-700: #223862;
+  --color-navy-600: #334E7D;
+
+  --color-brand-orange: #F59E0B;
+  --color-brand-orange-hover: #D97706;
+  --color-brand-orange-ink: #B45309;
+
+  --color-surface-canvas: #F8F9FB;
+  --color-surface-card: #FFFFFF;
+  --color-surface-muted: #F1F3F6;
+
+  --color-ink-primary: #1A202C;
+  --color-ink-secondary: #475569;
+  --color-ink-muted: #64748B;
+
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-surface-canvas);
+    color: var(--color-ink-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  button, a, input, select {
+    outline-color: #F59E0B;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
